@@ -16,6 +16,8 @@ combat, character sheets, and a rules library. *React, Node.js, PostgreSQL. Priv
 Tournament registration, a competition engine, match rooms, results integrity and two-person finance
 approvals. *Vue, Fastify, MongoDB.*
 
+<a href="https://github.com/sina7843/esports-platform-iran"><img src="assets/esports-platform.jpg" alt="Esports Platform event list" width="640"></a>
+
 ### [Dragon Ecosystem](https://github.com/sina7843/Dragon-Ecosystem)
 Bilingual esports news and tournaments with a ledger-based wallet and role-based administration.
 *Vue, Fastify, MongoDB.*
