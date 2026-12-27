@@ -1,18 +1,35 @@
-<h1 align="center">Hi 👋, I'm Sina Khalegha</h1>
-<h3 align="center">A fullStack developer from Iran</h3>
+# Sina Khalegha
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=sina7843" alt="sina7843" /></a> </p>
+Full-stack developer. I build web products end to end with **TypeScript, Vue, React and Node.js**:
+data model, API, real-time features, interface, tests and deployment. Much of my work is Persian-first
+and right-to-left. Co-founder of Brainy Coders.
 
-- 🔭 I’m currently working on **EasyBimeh**
+## Selected work
 
-- 💬 Ask me about **Vue, Nodejs and Asp.net**
+### [New World](https://dndworld.ir) · live
+A Persian home for tabletop role-playing: world building, a live virtual table with maps, 3D dice and
+combat, character sheets, and a rules library. *React, Node.js, PostgreSQL. Private source.*
 
-- 📫 How to reach me **Sinakh7843@gmail.com**
+<a href="https://dndworld.ir"><img src="assets/new-world.jpg" alt="New World home page" width="640"></a>
 
-<p align="left">
-</p>
+### [Table Companion](https://github.com/sina7843/Table-Companion-Runner)
+Live combat for a Dungeon Master and players on separate devices. The server owns every rule and removes
+hidden information before it is sent. *React, Node.js, PostgreSQL, Server-Sent Events.*
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://quasar.dev/" target="_blank" rel="noreferrer"> <img src="https://cdn.quasar.dev/logo/svg/quasar-logo.svg" alt="quasar" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> <a href="https://vuetifyjs.com/en/" target="_blank" rel="noreferrer"> <img src="https://bestofjs.org/logos/vuetify.svg" alt="vuetify" width="40" height="40"/> </a> </p>
+<a href="https://github.com/sina7843/Table-Companion-Runner"><img src="assets/table-companion.jpg" alt="Table Companion live combat view" width="640"></a>
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=sina7843&show_icons=true&locale=en&layout=compact" alt="sina7843" /></p>
+### [Esports Platform](https://github.com/sina7843/esports-platform-iran)
+Tournament registration, a competition engine, match rooms, results integrity and two-person finance
+approvals. *Vue, Fastify, MongoDB.*
+
+### [Dragon Ecosystem](https://github.com/sina7843/Dragon-Ecosystem)
+Bilingual esports news and tournaments with a ledger-based wallet and role-based administration.
+*Vue, Fastify, MongoDB.*
+
+## Tools
+
+TypeScript · Vue · React · Node.js · Fastify · PostgreSQL · MongoDB · Playwright · Docker · GitHub Actions
+
+## Contact
+
+[sinakh7843@gmail.com](mailto:sinakh7843@gmail.com) · [X](https://twitter.com/sinaKhalegha)
