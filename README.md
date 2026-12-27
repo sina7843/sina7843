@@ -12,12 +12,6 @@ combat, character sheets, and a rules library. *React, Node.js, PostgreSQL. Priv
 
 <a href="https://dndworld.ir"><img src="assets/new-world.jpg" alt="New World home page" width="640"></a>
 
-### [Table Companion](https://github.com/sina7843/Table-Companion-Runner)
-Live combat for a Dungeon Master and players on separate devices. The server owns every rule and removes
-hidden information before it is sent. *React, Node.js, PostgreSQL, Server-Sent Events.*
-
-<a href="https://github.com/sina7843/Table-Companion-Runner"><img src="assets/table-companion.jpg" alt="Table Companion live combat view" width="640"></a>
-
 ### [Esports Platform](https://github.com/sina7843/esports-platform-iran)
 Tournament registration, a competition engine, match rooms, results integrity and two-person finance
 approvals. *Vue, Fastify, MongoDB.*
