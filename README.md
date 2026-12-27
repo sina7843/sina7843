@@ -20,6 +20,8 @@ approvals. *Vue, Fastify, MongoDB.*
 Bilingual esports news and tournaments with a ledger-based wallet and role-based administration.
 *Vue, Fastify, MongoDB.*
 
+<a href="https://github.com/sina7843/Dragon-Ecosystem"><img src="assets/dragon-ecosystem.jpg" alt="Dragon Ecosystem tournament list" width="640"></a>
+
 ## Tools
 
 TypeScript · Vue · React · Node.js · Fastify · PostgreSQL · MongoDB · Playwright · Docker · GitHub Actions
